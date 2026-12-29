@@ -38,7 +38,7 @@ Given the warden is logged in.
 When the warden adds, updates or deletes student details.
 Then the system should save the changes in the database.
 
-4**US-4: Record Student Entry**
+4 **US-4: Record Student Entry**
 Given the watchman is logged in.
 When the watchman records a student's entry.
 Then the system should save the student entry details with date and time.
