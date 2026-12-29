@@ -57,3 +57,4 @@ Then the system should display student movement details.
 Given the rector is logged in.
 When the rector adds, updates or deletes staff accounts.
 Then the system should save the changes and manage staff access.
+
